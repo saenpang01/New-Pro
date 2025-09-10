@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อัตราแลกเปลี่ยนเงิน</title>
+    <link rel="stylesheet" href="/public/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+            <img src="your-logo.png" alt="CRIUS CAPITAL CURRENCY Logo" class="logo-img">
+            <h1>CRIUS CAPITAL CURRENCY</h1>
+        </div>
+        <div class="header-date">
+            <h2 id="current-date"></h2>
+            <p id="current-time"></p>
+        </div>
+        <button id="update-btn" class="update-button">อัปเดตราคา</button>
+    </header>
+
+    <main class="container">
+        <div class="rate-card">
+            <h2>อัตราแลกเปลี่ยนเงินต่างประเทศ</h2>
+            <div class="table-container">
+                <table id="currency-table">
+                    <thead>
+                        <tr>
+                            <th>สกุลเงิน</th>
+                            <th></th>
+                            <th>อัตราซื้อ</th>
+                            <th>อัตราขาย</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+            <div class="disclaimer">
+                <p>อัตราแลกเปลี่ยนข้างต้นอาจมีการเปลี่ยนแปลง โปรดสอบถามอัตราจริง ณ วันที่ทำรายการ</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="/public/js/script.js"></script>
+</body>
+</html>

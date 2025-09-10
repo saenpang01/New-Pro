@@ -1,0 +1,170 @@
+:root {
+    --primary-color: #008B8B;
+    --secondary-color: #FF8C00;
+    --background-color: #F8F8F8;
+    --text-color: #333;
+    --accent-color: #fff;
+    --table-header-bg: #00796B;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Sarabun', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.header {
+    width: 100%;
+    max-width: 1200px;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 50px;
+    margin-right: 15px;
+}
+
+.header-date {
+    text-align: right;
+    font-size: 1.1em;
+}
+
+.header-date #current-time {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+    margin-top: 20px;
+    flex-grow: 1;
+}
+
+.rate-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.rate-card h2 {
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+#currency-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+#currency-table thead {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+}
+
+#currency-table th, #currency-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#currency-table th:first-child,
+#currency-table td:first-child {
+    font-weight: 600;
+}
+
+#currency-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#currency-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.disclaimer {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #888;
+}
+
+.update-button {
+    background-color: var(--secondary-color);
+    color: var(--accent-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.update-button:hover {
+    background-color: #e57a00; /* Darker orange on hover */
+}
+
+/* Add CSS for the blinking effect */
+.blinking-text {
+    animation: blinker 0.8s linear infinite;
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .header-date {
+        margin-top: 10px;
+        text-align: left;
+    }
+
+    .rate-card {
+        padding: 20px;
+    }
+
+    #currency-table th, #currency-table td {
+        padding: 10px;
+        font-size: 0.9em;
+    }
+}
